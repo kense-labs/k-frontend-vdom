@@ -1,0 +1,8 @@
+{
+  "scope": "虚拟 DOM 树节点差分器，比较新旧节点的标签、键与属性哈希决定复用更新（patch）或整节点替换（replace）。",
+  "domain": "新旧节点标签、键、属性哈希与存活态共 48 组 VDOM 差分验证。",
+  "mutant": [
+    "    if old_tag != new_tag || old_key != new_key {",
+    "    if old_tag != new_tag {"
+  ]
+}
