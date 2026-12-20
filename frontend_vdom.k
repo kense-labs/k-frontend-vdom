@@ -1,7 +1,7 @@
 namespace frontend_vdom;
 
 import std;
-import .internal.core;
+import .internal.frontend_vdom_core;
 
 struct DiffPatch {
     ok:       bool = false,
