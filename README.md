@@ -1,6 +1,6 @@
 # k-frontend-vdom
 
-K1349 · 虚拟文档差分 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1349 · 虚拟文档差分 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 虚拟 DOM 树节点差分器，比较新旧节点的标签、键与属性哈希决定复用更新（patch）或整节点替换（replace）。
 
@@ -11,7 +11,7 @@ K1349 · 虚拟文档差分 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import frontend_vdom;`：
 
 ```sh
-k add kense-labs/k-frontend-vdom --version "^0.1.0"
+k add kense-labs/k-frontend-vdom --version "^0.1.1"
 k lock
 k audit
 ```
