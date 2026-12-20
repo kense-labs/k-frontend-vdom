@@ -11,5 +11,10 @@ fn main() {
 
     let upd = frontend_vdom::diff_tree(1, 10, 5, 1, 10, 9);
     assert(upd.ok && upd.patch_op == 1 && upd.reused);
+    assert(frontend_vdom::vdom_diagnostic(0) == "ok");
+    assert(frontend_vdom::vdom_diagnostic(1) == "invalid_vnode_tag");
+    assert(frontend_vdom::vdom_diagnostic(99) == "unknown_error");
+    let cov_noop = frontend_vdom::diff_tree(1, 10, 5, 1, 10, 5);
+    assert(cov_noop.ok && cov_noop.patch_op == 0 && cov_noop.reused);
     print("E2E OK");
 }
